@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Saif Elmasry Vape Store</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  font-family:Arial, sans-serif;
+  background:url("https://i.ibb.co/k62NH0HM/IMG-20251225-WA0000.jpg") center/cover no-repeat;
+  overflow:hidden;
+}
+
+/* ===== العناوين ===== */
+.header{
+  text-align:center;
+  margin-top:12px;
+}
+.store{
+  font-size:22px;
+  color:white;
+  font-weight:bold;
+}
+.slogan{
+  font-size:16px;
+  color:#00ffcc;
+  animation:glow 2s infinite alternate;
+}
+@keyframes glow{
+  from{text-shadow:0 0 4px #00ffcc}
+  to{text-shadow:0 0 12px #00ffcc}
+}
+
+/* ===== مربع السوشيال ===== */
+.social{
+  position:absolute;
+  top:480px;
+  left:50%;
+  transform:translateX(-50%);
+  background:rgba(0,0,0,.6);
+  padding:10px 14px;
+  border-radius:16px;
+  display:flex;
+  gap:14px;
+}
+.social span{
+  font-size:26px;
+  cursor:pointer;
+}
+
+/* ===== المنتجات ===== */
+.products{
+  position:fixed;
+  top:110px;
+  width:75px;
+  height:340px;
+  overflow:hidden;
+}
+.right{right:6px}
+.left{left:6px}
+
+.track{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  animation:scroll 16s linear infinite;
+}
+.track img{
+  width:100%;
+  border-radius:10px;
+}
+@keyframes scroll{
+  from{transform:translateY(0)}
+  to{transform:translateY(-50%)}
+}
+
+/* ===== اختيار الفيس ===== */
+.fb-bg{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.7);
+}
+.fb-box{
+  background:#111;
+  color:#fff;
+  width:80%;
+  margin:45% auto;
+  padding:20px;
+  border-radius:16px;
+  text-align:center;
+}
+.fb-box a{
+  display:block;
+  margin:10px 0;
+  padding:10px;
+  background:#1877f2;
+  color:#fff;
+  text-decoration:none;
+  border-radius:10px;
+}
+.fb-box button{
+  padding:8px 14px;
+  border:none;
+  border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="store">Saif Elmasry Vape Store 🚭💨</div>
+  <div class="slogan">Stop Smoking Start Vaping</div>
+</div>
+
+<!-- السوشيال -->
+<div class="social">
+  <span onclick="openFB()">📘</span>
+  <span>📸</span>
+  <span>🎵</span>
+  <span>📍</span>
+</div>
+
+<!-- منتجات يمين -->
+<div class="products right">
+  <div class="track">
+    <img src="https://i.ibb.co/GfL9hPHC/TOKYO-SUPER-COOL-HONEY-PEACH.webp">
+    <img src="https://i.ibb.co/PHZ47jQ/nasty-juice-blackcurrant-lemonade-wicked-haze.webp">
+    <img src="https://i.ibb.co/LXkQjFtL/Oxpassionsalt.webp">
+    <img src="https://i.ibb.co/GfL9hPHC/TOKYO-SUPER-COOL-HONEY-PEACH.webp">
+  </div>
+</div>
+
+<!-- منتجات شمال -->
+<div class="products left">
+  <div class="track">
+    <img src="https://i.ibb.co/xqSPtCzw/6b753fbc-ff8b-4951-b094-8753904fba46.webp">
+    <img src="https://i.ibb.co/C3D2M39t/a9f42bb5-f826-45e4-a0dc-54ea543986a6.webp">
+    <img src="https://i.ibb.co/3x0QPDg/download.jpg">
+    <img src="https://i.ibb.co/xqSPtCzw/6b753fbc-ff8b-4951-b094-8753904fba46.webp">
+  </div>
+</div>
+
+<!-- اختيار الفيس -->
+<div class="fb-bg" id="fb">
+  <div class="fb-box">
+    <h3>اختار صفحة الفيسبوك</h3>
+    <a href="https://www.facebook.com/saif.elmasry.938063" target="_blank">صفحة 1</a>
+    <a href="https://www.facebook.com/profile.php?id=100067867912762" target="_blank">صفحة 2</a>
+    <button onclick="closeFB()">إغلاق</button>
+  </div>
+</div>
+
+<script>
+function openFB(){document.getElementById("fb").style.display="block";}
+function closeFB(){document.getElementById("fb").style.display="none";}
+</script>
+
+</body>
+</html>
